@@ -1,0 +1,30 @@
+/* Tahnee Parisian, Lab 6/list.css, 2026-02-25 */
+body {
+    border: 5px dashed red;
+}
+
+h1 {
+    color: rgba(150, 83, 169, 0.725);
+    text-align: center;
+}
+
+/* should i zero the rest of the sides */
+p {
+padding-left: 20px;
+}
+
+ul {
+    list-style-type: none;
+    
+}
+li {
+    padding-top: 20px;
+    width: 100px;
+    border-bottom: 3px dotted black;
+}
+li a {
+    color: blueviolet;
+    text-decoration: none;
+    /* padding-top: 20px; */
+        
+}

@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.6rem;
+    color: #2f2f2f;
+    background-color: antiquewhite;
+}
+
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+h1, h2, h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 100%;
+    color: darkgreen;
+}
+
+
+header {
+    background-color: rgba(264, 241, 233, 0.9);
+    color: rgb(0, 38, 100);
+    padding: 28px 0;
+    border-bottom: 1px solid rgba(47, 47, 47, 0.12);
+    text-align: center;
+
+}
+
+/* makes it center */
+.moonlit {
+padding: 70px 0;
+text-align: center;
+}
+/* bunk color choice */
+a {
+    color: indianred;
+    text-decoration: none;
+}
+
+/* header nav horizontal */
+.site-nav ul{
+list-style: none;
+padding: 0;
+margin: 0;
+display: flex;
+justify-content: center;
+gap: 10px;
+}
+
+li {
+    list-style-type: none;
+    
+}
+
+/* header nav links */
+.site-nav a {
+    display: inline-block;
+    color: darkblue;
+    padding: 0.25rem 0.15rem;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+/* fake links to book sections/shop section */
+.shop-list {
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+/* same as container css */
+.featured {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+/* book photos  */
+.featured img {
+    max-width: 20%;
+    padding-right: 20px;
+}
+
